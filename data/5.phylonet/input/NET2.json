@@ -1,0 +1,33 @@
+{
+  "project_root": "/mnt/data0/yue/2026-04-22-phylonet",
+  "multitree_file": "tree-set-accspplabel-filtered-rooted-singlecopy-NET2.nwk",
+
+  "results_root": "NET2_results",
+
+  "max_reticulations": [0, 1, 2, 3, 4, 5],
+
+  "phylonet_jar": "/mnt/data0/yue/2026-04-22-phylonet/PhyloNet.jar",
+
+  "mpl": {
+    "bootstrap_threshold": null,
+    "runs_per_task": 1,
+    "networks_to_keep": 5,
+    "threads": 24,
+    "operation_weights": [0.10, 0.10, 0.15, 0.55, 0.15, 0.15, 2.80],
+    "dendroscope_format": true,
+    "write_nexus_out": true,
+    "nexus_out_name": "trees_out.nex",
+    "trailing_name": "stream.txt",
+    "seed_placeholder": "__SEED__"
+  },
+
+  "slurm": {
+    "account": "e3b",
+    "partition": "e3b1,short",
+    "cpus_per_task": 12,
+    "mem": "32G",
+    "time": "12:00:00",
+    "array": "1-500%100"
+  }
+}
+
